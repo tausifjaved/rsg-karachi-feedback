@@ -43,14 +43,16 @@ window.FeedbackStore = (function () {
       rememberRated(entry.sessionId);
       return entry;
     }
+    const headers = {
+      "Content-Type": "application/json",
+      apikey: cfg.supabaseAnonKey,
+      Prefer: "return=minimal",
+    };
+    // Legacy anon keys are JWTs and also go in Authorization; new sb_publishable_ keys must not.
+    if (!cfg.supabaseAnonKey.startsWith("sb_")) headers.Authorization = "Bearer " + cfg.supabaseAnonKey;
     const res = await fetch(cfg.supabaseUrl.replace(/\/$/, "") + "/rest/v1/feedback", {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        apikey: cfg.supabaseAnonKey,
-        Authorization: "Bearer " + cfg.supabaseAnonKey,
-        Prefer: "return=minimal",
-      },
+      headers,
       body: JSON.stringify({
         session_id: entry.sessionId,
         rating: entry.rating,

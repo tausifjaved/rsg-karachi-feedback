@@ -1,8 +1,8 @@
-// Fill these in from Supabase → Project Settings → API.
-// The anon (public) key is meant to be in the browser; the table's security rules only let it INSERT.
-// Never put the service_role key here.
-// Leave both empty to run in preview mode (feedback saved in this browser only).
+// Supabase connection (Project Settings → API Keys).
+// The publishable/anon key is meant to be in the browser; the table's security rules only let it INSERT.
+// Never put the secret / service_role key here.
+// Set both to "" to run in preview mode (feedback saved in this browser only).
 window.FEEDBACK_CONFIG = {
-  supabaseUrl: "",      // e.g. "https://abcdefghijkl.supabase.co"
-  supabaseAnonKey: "",  // the "anon public" key
+  supabaseUrl: "https://eubvqfduiwilldiolggr.supabase.co",
+  supabaseAnonKey: "sb_publishable_-gqB7haPRmT9Q7wMfKBjaw_csvTT6zb",
 };
