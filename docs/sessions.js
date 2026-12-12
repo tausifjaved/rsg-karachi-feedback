@@ -1,0 +1,52 @@
+// RSG Karachi 2026 agenda, taken from https://agilegatherings.pk/agenda/ on 12 Dec 2026.
+// Only rateable sessions (keynotes, talks, workshops, panels) are listed; breaks, ceremonies,
+// quizzes and "to be announced" slots are left out. Organizers: edit this list if the agenda changes.
+window.SESSIONS = [
+  // Day 1 · Sat 12 Dec · In person
+  { id: "d1-keynote-zia", day: "Day 1 · Sat 12 Dec", time: "09:30", room: "Hall C", type: "Opening Keynote",
+    title: "Hands-on Product Discovery with AI, Keeping Human Creativity First", speaker: "Zia Malik" },
+  { id: "d1-early-career", day: "Day 1 · Sat 12 Dec", time: "11:30", room: "Hall C", type: "Talk",
+    title: "Growing Early-Career Talent in the Age of AI", speaker: "Faiza Yousuf" },
+  { id: "d1-agile-dashboards", day: "Day 1 · Sat 12 Dec", time: "11:30", room: "Hall C", type: "Talk",
+    title: "Vibe Code Your Own Agile Dashboards", speaker: "Numrah Khan" },
+  { id: "d1-beaver-parrot", day: "Day 1 · Sat 12 Dec", time: "11:30", room: "Hall B", type: "Talk",
+    title: "The Beaver Builds. The Parrot Bluffs. Running a Sprint with AI Teammates", speaker: "Sejafah Abroo" },
+  { id: "d1-scrum-vibe", day: "Day 1 · Sat 12 Dec", time: "12:15", room: "Hall B", type: "Talk",
+    title: "Scrum Meets Vibe Coding: From Idea to Working Product", speaker: "Muhammad Hassan" },
+  { id: "d1-miro-discovery", day: "Day 1 · Sat 12 Dec", time: "14:00", room: "Hall C", type: "Miro Workshop",
+    title: "Product Discovery with Miro AI", speaker: "Alina Nisar & Hassan Alvi" },
+  { id: "d1-agentic-delivery", day: "Day 1 · Sat 12 Dec", time: "14:00", room: "Hall B", type: "Workshop",
+    title: "Reimagining Agile Delivery in the Agentic AI Era", speaker: "Muhammad Arbab" },
+  { id: "d1-ai-films", day: "Day 1 · Sat 12 Dec", time: "15:00", room: "Hall C", type: "Workshop",
+    title: "Directed by AI: How to Create AI Films", speaker: "Taha Shuja" },
+  { id: "d1-ai-quality", day: "Day 1 · Sat 12 Dec", time: "15:00", room: "Hall B", type: "Workshop",
+    title: "Beyond Automation: The Rise of AI-Driven Quality Engineering", speaker: "Muhammad Kamran" },
+  { id: "d1-keynote-abid", day: "Day 1 · Sat 12 Dec", time: "16:30", room: "Hall C", type: "Closing Keynote",
+    title: "Anarchy Is Underrated: How Self-Organising Structures Keep Enterprises Adaptive as They Grow", speaker: "Abid Quereshi" },
+
+  // Day 2 · Sun 13 Dec · In person
+  { id: "d2-six-hats", day: "Day 2 · Sun 13 Dec", time: "09:00", room: "Hall C", type: "Opening Keynote",
+    title: "Six Thinking Hats: Hands-on Workshop", speaker: "Abid Quereshi" },
+  { id: "d2-evals-swarm", day: "Day 2 · Sun 13 Dec", time: "10:45", room: "Hall C", type: "Workshop",
+    title: "Release the Swarm: How Product Owners Test What AI Agents Produce", speaker: "Mashhood Rastgar" },
+  { id: "d2-situational-leadership", day: "Day 2 · Sun 13 Dec", time: "12:15", room: "Hall C", type: "Workshop",
+    title: "Situational Leadership for Scrum Teams", speaker: "Asad Farooq Siddiqi" },
+  { id: "d2-visual-thinking", day: "Day 2 · Sun 13 Dec", time: "14:00", room: "Hall C", type: "Workshop",
+    title: "Visual Thinking: Hands-on Workshop", speaker: "Zia Malik" },
+  { id: "d2-panel-leadership", day: "Day 2 · Sun 13 Dec", time: "15:00", room: "Hall C", type: "Panel",
+    title: "Leadership in the Age of AI", speaker: "Jahan Ara, Shahzad Shahid, Ali Imran & Dr. Ammara Aftab" },
+  { id: "d2-state-of-agility", day: "Day 2 · Sun 13 Dec", time: "16:15", room: "Hall C", type: "Closing Keynote",
+    title: "The State of Agility in Pakistan", speaker: "Mohsin Shahzad" },
+
+  // Day 3 · Sat 19 Dec · Live online
+  { id: "d3-keynote-salimi", day: "Day 3 · Sat 19 Dec · Online", time: "14:00", room: "Live Online", type: "Opening Keynote",
+    title: "What It Really Takes: Leading Product Teams When AI Rewrites the Market", speaker: "Sohrab Salimi" },
+  { id: "d3-wrong-thing", day: "Day 3 · Sat 19 Dec · Online", time: "15:00", room: "Live Online", type: "Spotlight Talk",
+    title: "Building the Wrong Thing Has Never Been Easier", speaker: "Pete Deemer" },
+  { id: "d3-race-adaptability", day: "Day 3 · Sat 19 Dec · Online", time: "17:00", room: "Live Online", type: "Spotlight Talk",
+    title: "The Race for AI or the Race for Adaptability?", speaker: "Malene Jacobsen" },
+  { id: "d3-women-scrum", day: "Day 3 · Sat 19 Dec · Online", time: "20:00", room: "Live Online", type: "Panel",
+    title: "Women and Scrum", speaker: "Anu Smalley, Kate Megaw & Zuzana Sochova" },
+  { id: "d3-keynote-west", day: "Day 3 · Sat 19 Dec · Online", time: "22:00", room: "Live Online", type: "Closing Keynote",
+    title: "Building Got Cheap. Deciding Didn't.", speaker: "Dave West" },
+];

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RSG Karachi 2026 session feedback</title>
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>RSG Karachi 2026 session feedback</h1>
+      <p class="sub">Tell the organizers which talks were valuable.</p>
+      <p id="notice" class="notice" role="status" hidden></p>
+    </header>
+
+    <section aria-labelledby="pick-heading">
+      <h2 id="pick-heading">1. Pick a session</h2>
+      <ul id="session-list" class="session-list" role="list"></ul>
+    </section>
+
+    <p id="thanks" class="thanks" role="status" hidden>Thanks for your feedback!</p>
+
+    <form id="feedback-form" class="card" novalidate hidden>
+      <h2>2. Rate <span id="selected-title"></span></h2>
+
+      <fieldset class="stars-field">
+        <legend>Your rating</legend>
+        <div class="stars" id="stars" role="radiogroup" aria-label="Rating, 1 to 5 stars">
+          <!-- radios injected by app.js -->
+        </div>
+        <span id="rating-label" class="rating-label">No rating yet</span>
+      </fieldset>
+      <p id="rating-error" class="error" aria-live="polite"></p>
+
+      <label for="comment" class="comment-label">Comment <span class="optional">(optional)</span></label>
+      <textarea id="comment" name="comment" rows="4" maxlength="280"
+        aria-describedby="counter" placeholder="What stood out?"></textarea>
+      <div id="counter" class="counter" aria-live="polite">0 / 280</div>
+
+      <button type="submit" class="submit">Submit feedback</button>
+    </form>
+
+    <section id="results" class="results" aria-labelledby="results-heading" hidden>
+      <h2 id="results-heading">Preview: feedback saved in this browser</h2>
+      <p class="muted">Shown in preview mode only. Live results are in the Supabase dashboard.</p>
+      <div id="results-body"></div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="sessions.js"></script>
+  <script src="storage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
